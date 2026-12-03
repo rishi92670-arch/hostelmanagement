@@ -1,0 +1,11 @@
+{
+  "name": "hostel-management-system",
+  "version": "1.0.0",
+  "description": "HostelHub - Full Stack Hostel Management System",
+  "scripts": {
+    "start": "start.bat",
+    "server": "npm --prefix server start",
+    "client": "npm --prefix client run dev",
+    "seed": "npm --prefix server run seed"
+  }
+}
